@@ -1,0 +1,8 @@
+{
+  "name": "cookinggame",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "Original culinary simulator foundation",
+  "scripts": {"test": "node --test tests/*.test.js", "check": "node --check src/app.js && node --check src/simulation/engine.js && node --check src/content/catalog.js"}
+}

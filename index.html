@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cooking Game — Simulation Laboratory</title>
+  <link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+<header>
+  <div class="mast"><span class="mark" aria-hidden="true">CG</span><div><h1>Cooking Game</h1><small>Simulation laboratory <span id="version"></span></small></div></div>
+  <div class="clock"><span>Session time</span><strong id="clock">00:00:00</strong><span id="status">Real time · 1×</span></div>
+</header>
+<main>
+  <section class="toolbar" aria-label="Session controls">
+    <h2>Workstations</h2>
+    <div><button type="button" id="pause">Pause</button><button type="button" id="reset" class="secondary">Reset session</button></div>
+  </section>
+  <aside class="notice" role="note"><strong>Experimental models:</strong> quantities, temperatures and outcome proxies are not validated real-world cooking or food safety instructions.</aside>
+  <div id="stations" class="stations"></div>
+  <section class="log" aria-labelledby="activity-title"><h2 id="activity-title">Activity</h2><ol id="activity"><li>No actions yet.</li></ol></section>
+</main>
+<footer><a href="docs/ROADMAP.md">Roadmap</a> · <a href="docs/CURRICULUM.md">Curriculum</a> · <a href="docs/SOURCES.md">Sources</a></footer>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>
